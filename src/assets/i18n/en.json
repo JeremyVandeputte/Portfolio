@@ -90,13 +90,13 @@
     "elia": {
       "title": "Elia Imbalance Price",
       "description": "Retrieval and visualization of the electrical grid imbalance price and its forecast via the Elia API.",
-      "detail": "Detailed description coming soon."
+      "detail": "Context\nIn Belgium, the transmission system operator Elia publishes imbalance prices. These prices are used for the financial settlement of Balance Responsible Parties (BRPs) when electricity injection and offtake don't match. Since a 2024 proof of concept, Elia also publishes a forecast of the imbalance price for the next quarter-hour. This information is useful day to day, but it is spread across several datasets.\n\nGoal\nGive an engineer quick, simple access to this information in one place, as part of their daily work.\n\nFeatures\n• Automatic data retrieval through Elia's APIs:\n– Imbalance prices per quarter-hour, with history going back to 22/05/2024 (MARI go-live in Belgium), updated daily.\n– Imbalance price forecast for the next quarter-hour, available one minute before it starts.\n• Display of the forecast details:\n– the component that determines the price (aFRR, mFRR, cap, floor or deadband);\n– a dynamic range for the expected price;\n– the confidence level used to calculate that range (e.g. 80%);\n– the data quality status (valid or invalid).\n• Side-by-side comparison of the forecast with the price actually published.\n\nBuilt-in caveats\n• Prices published each quarter-hour are not yet validated and are for information only. Elia validates month M data after the 15th of month M+1.\n• The forecast supports decisions but guarantees nothing. It should be used alongside Elia's other indicators, such as 1-minute imbalance prices and the current system imbalance."
     },
     "portfolio": {
       "title": "Portfolio & CV",
       "description": "Showcase of my projects and downloadable résumé — the site you are currently viewing.",
       "technique": "AI-Assisted Development (Claude Code)",
-      "detail": "Detailed description coming soon."
+      "detail": "Context\nI wanted a showcase of what I have already built and what I am capable of, easy to access at any time, whether for a recruiter, a company or a professional contact.\n\nGoal\nGive a clear, reliable view of my profile in a few minutes: my background, my skills, my real-world projects, and a simple way to get in touch.\n\nFeatures\n• A single page presenting my background, experience, skills and projects, with a menu to jump straight to each section.\n• A detailed view for each project, with its description, the technologies used and screenshots.\n• My résumé as a PDF, viewable on the site, downloadable and printable in one click.\n• The site in French and English, with a light and a dark theme; the visitor's choices are remembered.\n• A layout that works on phones as well as on desktop.\n• Pages generated in advance (Angular SSR prerendering), so they display quickly as soon as they are opened.\n\nHow it was built\nBuilt with Angular, with the help of AI (Claude Code), which let me move fast while keeping control over the design and code quality."
     },
     "justgaming": {
       "title": "JustGaming — Gaming social network",
@@ -107,6 +107,11 @@
       "title": "Farm Management Tool (FSM)",
       "description": "Farm management site for a simulation game.",
       "detail": "Detailed description coming soon."
+    },
+    "rjAroundTheWorld": {
+      "title": "RJAroundTheWorld — Travel blog",
+      "description": "Private travel journal where my partner and I share our trips with family and friends: dated stories with photos, videos, places on a map and notifications. Invitation-only, designed for mobile.",
+      "detail": "RJAroundTheWorld is the blog of our travels: a private journal, reserved for family and friends, where we tell day by day what we experience on the road. Each trip has its own journal, made of dated entries with text, photos, videos and the place where they were taken.\n\nWe built it to easily find all our travel memories in one place. Photos scattered across our phones, messages sent here and there, anecdotes we end up forgetting: everything is gathered here, organised by trip and by day.\n\nThe idea is to be able to look back on them simply, whenever we feel like it: relive a day, find the name of a beach or a trail, see a photo again, whether it's the next day or ten years from now. And to share them with those who follow us from afar.\n\nWhat you'll find there:\n• the journal of each trip, entry by entry, with its photos and videos;\n• a map for each trip, and a map of all trips, to see where we've been;\n• search and filters by day or by tag, to find a specific memory;\n• a notification for every new entry published.\n\nA private site: it can only be accessed with a secret link and an account. Nothing is public, nothing is indexed by search engines, and no data is entrusted to an external service (only the map tiles come from OpenStreetMap)."
     }
   },
   "contact": {
