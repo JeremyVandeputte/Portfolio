@@ -320,6 +320,7 @@
   font-size: 0.95rem;
   line-height: 1.7;
   margin-bottom: var(--space-4);
+  white-space: pre-line;
 }
 
 .project-modal__link {

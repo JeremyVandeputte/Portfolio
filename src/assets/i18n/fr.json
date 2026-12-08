@@ -90,13 +90,13 @@
     "elia": {
       "title": "Prix de déséquilibre électrique (Elia)",
       "description": "Récupération et visualisation du prix de déséquilibre électrique et de sa prévision via l'API Elia.",
-      "detail": "Description détaillée à venir."
+      "detail": "Contexte\nEn Belgique, le gestionnaire du réseau de transport Elia publie les prix de déséquilibre. Ils servent au règlement financier des responsables d'équilibre (BRP) quand l'injection et le prélèvement d'électricité ne correspondent pas. Elia publie aussi, depuis une preuve de concept menée en 2024, une prévision du prix pour le quart d'heure suivant. Ces informations sont utiles au quotidien, mais elles sont dispersées entre plusieurs jeux de données.\n\nObjectif\nDonner à un ingénieur un accès simple et rapide à ces informations dans le cadre de son travail, au même endroit.\n\nFonctionnalités\n• Récupération automatique des données via les API d'Elia :\n– Prix de déséquilibre au quart d'heure, avec un historique depuis le 22/05/2024 (mise en service de MARI en Belgique), mis à jour chaque jour.\n– Prévision du prix de déséquilibre pour le quart d'heure suivant, disponible une minute avant son début.\n• Affichage des informations de la prévision :\n– la composante qui détermine le prix (aFRR, mFRR, plafond, plancher ou deadband) ;\n– une fourchette dynamique du prix attendu ;\n– le niveau de confiance utilisé pour calculer cette fourchette (par exemple 80 %) ;\n– le statut de qualité des données (valide ou invalide).\n• Comparaison possible entre la prévision et le prix effectivement publié.\n\nPoints d'attention intégrés\n• Les prix publiés au quart d'heure ne sont pas encore validés et restent indicatifs. Elia valide les données du mois M après le 15 du mois M+1.\n• La prévision est une aide à la décision et non une garantie. Il faut l'utiliser avec les autres indicateurs d'Elia, comme les prix à la minute ou le déséquilibre actuel du système."
     },
     "portfolio": {
       "title": "Portfolio & CV",
       "description": "Présentation de mes projets et de mon CV téléchargeable — le site que vous consultez actuellement.",
       "technique": "Développement assisté par IA (Claude Code)",
-      "detail": "Description détaillée à venir."
+      "detail": "Contexte\nJe voulais une vitrine qui montre ce que j'ai déjà réalisé et ce dont je suis capable, facilement accessible à tout moment, que ce soit pour un recruteur, une entreprise ou un contact professionnel.\n\nObjectif\nDonner en quelques minutes une vue claire et fiable de mon profil : mon parcours, mes compétences, mes projets concrets, et un moyen simple de me contacter.\n\nFonctionnalités\n• Une page unique qui présente mon parcours, mes expériences, mes compétences et mes projets, avec un menu pour aller directement à chaque section.\n• Une fiche détaillée pour chaque projet, avec sa description, les technologies utilisées et des captures d'écran.\n• Mon CV au format PDF, consultable sur le site, téléchargeable et imprimable en un clic.\n• Le site en français et en anglais, avec un thème clair et un thème sombre ; les choix du visiteur sont mémorisés.\n• Un affichage adapté au téléphone comme à l'ordinateur.\n• Des pages générées à l'avance (prérendu Angular SSR), pour un affichage rapide dès l'ouverture.\n\nRéalisation\nDéveloppé avec Angular, avec l'aide de l'IA (Claude Code), ce qui m'a permis d'avancer vite tout en gardant la main sur la conception et la qualité du code."
     },
     "justgaming": {
       "title": "JustGaming — Réseau social gaming",
@@ -107,6 +107,11 @@
       "title": "Outil de gestion d'exploitation agricole (FSM)",
       "description": "Site de gestion d'exploitation agricole pour jeu de simulation.",
       "detail": "Description détaillée à venir."
+    },
+    "rjAroundTheWorld": {
+      "title": "RJAroundTheWorld — Blog de voyage",
+      "description": "Journal de voyage privé où ma compagne et moi racontons nos voyages à nos proches : récits datés avec photos, vidéos, lieux sur une carte et notifications. Accessible uniquement sur invitation, pensé pour le mobile.",
+      "detail": "RJAroundTheWorld est le blog de nos voyages : un journal privé, réservé à nos proches, où nous racontons au fil des jours ce que nous vivons sur la route. Chaque voyage y a son journal, fait d'entrées datées avec un texte, des photos, des vidéos et le lieu où elles ont été prises.\n\nNous l'avons créé pour retrouver facilement tous nos souvenirs de voyage en un seul endroit. Les photos dispersées dans nos téléphones, les messages envoyés à droite et à gauche, les anecdotes qu'on finit par oublier : tout est réuni ici, rangé par voyage et par jour.\n\nL'idée est de pouvoir les reconsulter simplement, quand on en a envie : revivre une journée, retrouver le nom d'une plage ou d'un sentier, revoir une photo, que ce soit le lendemain ou dans dix ans. Et de les partager avec celles et ceux qui nous suivent de loin.\n\nCe que vous y trouverez :\n• le journal de chaque voyage, entrée par entrée, avec ses photos et ses vidéos ;\n• une carte par voyage, et une carte de tous les voyages, pour voir où nous sommes passés ;\n• une recherche et des filtres par jour ou par tag, pour retrouver un souvenir précis ;\n• une notification à chaque nouvelle entrée publiée.\n\nUn site privé : il n'est accessible qu'avec un lien secret et un compte. Rien n'est public, rien n'est référencé par les moteurs de recherche, et aucune donnée n'est confiée à un service extérieur (seuls les fonds de carte viennent d'OpenStreetMap)."
     }
   },
   "contact": {

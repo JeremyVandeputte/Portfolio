@@ -9,6 +9,7 @@ images/projects/
   portfolio/
   justgaming/
   fsm-farm-manager/
+  rj-around-the-world/
 ```
 
 To add screenshots for a project:
